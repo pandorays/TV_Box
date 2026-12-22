@@ -1,166 +1,40 @@
 {
-
-    "urls": [
-
-       
-
-
-
-
-
-{"name":"吾爱有三日月与卿","url":"http://52bsj.vip:98/wuai"},
-
-
-
-
-
-
-
-        {
-
-            "url": "http://我不是.肥猫.love:63/接口禁止贩卖",
-
-            "name": "我不是.肥猫.LOVE"
-
-        },
-
-         
-
-
-
-   
-
-  
-
-        {
-
-            "url": "http://xhww.fun:63/小米/DEMO.json",
-
-            "name": "XIAOMI.小暴脾气.FUN"
-
-        },
-
-         
-
-
-
-   
-
-  
-
-        {
-
-            "url": "http://饭太硬.top/tv",
-
-            "name": "饭太硬.TOP"
-
-        },
-
-         
-
-
-
-   
-
-  
-
-        {
-
-            "url": "https://weixine.net/ysc.json",
-
-            "name": "运输车(跑马灯).NET"
-
-        },
-
-         
-
-
-
-   
-
-  
-
-        {
-
-            "url": "http://home.jundie.top:81/top98.json",
-
-            "name": "俊佬.TOP"
-
-        },
-
-         
-
-
-
-   
-
-  
-
-
-        {
-
-            "url": "http://xhdwc.tk/0",
-
-            "name": "纯一骚零.TK"
-
-        },
-
-         
-
-
-
-   
-
-  
-
-        {
-
-            "url": "https://tvbox.cainisi.cf",
-
-            "name": "菜妮丝 XBPQ.CF"
-
-        },
-
-         
-
-
-
-   
-
-  
-
-        {
-
-            "url": "https://anaer.github.io/Meow/meow.json",
-
-            "name": "喵喵.GIT"
-
-        },
-
-         
-
-
-
-   
-
-  
-
-                {
-
-            "url": "https://jihulab.com/bh666/YGBH/-/raw/main/ygbox.json",
-
-            "name": "宝盒汇·月光宝盒.COM"
-
-        }
-
-       
-
-       
-
-        
-
-      
-
-    ]
-
+  "urls": [
+    {
+      "name": "肥猫",
+      "url": "http://肥猫.net/tv"
+    },
+    {
+      "name": "王二小",
+      "url": "https://d.kstore.dev/download/9280/wex.json"
+    },
+    {
+      "name": "老刘备",
+      "url": "https://raw.liucn.cc/box/m.json"
+    },
+    {
+      "name": "小马",
+      "url": "https://szyyds.cn/tv/x.json"
+    },
+    {
+      "name": "4K小盒子",
+      "url": "http://xhztv.top/4k.json"
+    },
+    {
+      "name": "小盒子单仓",
+      "url": "http://xhztv.top/xhz"
+    },
+    {
+      "name": "俊佬",
+      "url": "http://home.jundie.top:81/top98.json"
+    },
+    {
+      "name": "喵喵",
+      "url": "https://anaer.github.io/Meow/meow.json"
+    },
+    {
+      "name": "宝盒汇·月光宝盒",
+      "url": "https://jihulab.com/bh666/YGBH/-/raw/main/ygbox.json"
+    }
+  ]
 }

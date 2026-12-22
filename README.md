@@ -15,8 +15,30 @@ TVBox配置文件。所有资源均来自于各路大神无私分享，如有侵
 
 #TVBox各路大佬配置（排名不分先后）：
 
-本仓库多仓线路
-https://get.66a.zone/https://raw.githubusercontent.com/Crap996/TV_Box/main/996.TV
+本仓库多仓线路（2026-12-22 更新，原 Crap996 上游已失效，改为自维护）
+https://raw.githubusercontent.com/pandorays/TV_Box/main/996.TV
+
+## 2026-12-22 更新说明
+
+原 996.TV 中 10 条线路经实测多已失效（503 / 域名过期 / 证书失效），已替换为以下当前可用的影视仓 / TVBox 单仓接口：
+
+| 名称 | 地址 |
+| --- | --- |
+| 肥猫 | http://肥猫.net/tv |
+| 王二小 | https://d.kstore.dev/download/9280/wex.json |
+| 老刘备 | https://raw.liucn.cc/box/m.json |
+| 小马 | https://szyyds.cn/tv/x.json |
+| 4K小盒子 | http://xhztv.top/4k.json |
+| 小盒子单仓 | http://xhztv.top/xhz |
+| 俊佬 | http://home.jundie.top:81/top98.json |
+| 喵喵 | https://anaer.github.io/Meow/meow.json |
+| 宝盒汇·月光宝盒 | https://jihulab.com/bh666/YGBH/-/raw/main/ygbox.json |
+
+补充多仓源（可直接填入多仓地址，来自公开维护仓库 Lightconer/tvbox-ysc-config，每日自动更新）：
+- https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/多仓订阅.json
+- https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/单仓聚合.json
+
+以下为历史记录（2023 年版本，多数已失效，仅存档参考）：
 
 多仓线路
 
